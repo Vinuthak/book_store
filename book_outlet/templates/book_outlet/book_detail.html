@@ -1,0 +1,15 @@
+{% extends "book_outlet/base.html" %}
+{%block title %}{{ book.title }}
+{% endblock %}
+
+{% block content %}
+  <h1>{{ title }}</h1>
+  <h2>{{ author }}</h2>
+  <p>This book has a rating of {{rating }}.</p>
+
+  {% if is_bestelling %}
+    <p>This is a highly rated book!</p>
+  {% else %}
+    <p>This book is not a bestseller.</p>
+  {% endif %}
+{% endblock%}

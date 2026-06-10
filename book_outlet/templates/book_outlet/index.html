@@ -1,0 +1,10 @@
+{% extends 'book_outlet/base.html' %}
+
+{% block title %}Book Outlet - Home{% endblock %}
+
+{% block content %}
+  {% for book in books %}
+    <p><a href="{{ book.get_absolute_url }}">{{ book.title }}</a></p>
+    {% endfor %}
+    <p>Total books: {{ total_books }}</p>
+{% endblock %}
